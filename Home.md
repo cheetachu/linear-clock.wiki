@@ -1,1 +1,3 @@
-Welcome to the linear-clock wiki!
+# Useful Pages
+
+* [[Custom Options]]
