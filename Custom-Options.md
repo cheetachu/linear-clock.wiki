@@ -36,3 +36,9 @@ Example: https://cheetahchu.github.io/linear-clock/?hideSeparators=true
 If set to true, the standard 12-hour AM/PM clock is used. A 24-hour clock is default.
 
 Example: https://cheetahchu.github.io/linear-clock/?hour12=true
+
+## `hideHelp`
+
+If set to true, the help link will not appear.
+
+Example: https://cheetahchu.github.io/linear-clock/?hideHelp=true
