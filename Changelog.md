@@ -16,3 +16,6 @@ Exactly on the hour, a 0% filled box can be confused for 100% if someone isn't p
 
 Added day of week to digitial clock display.
 
+***
+
+Added end markers at the sides of the linear clock, to make the percentage of the day more visible from a distance, or with glare.
