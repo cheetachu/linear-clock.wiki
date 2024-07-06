@@ -4,3 +4,5 @@ The Linear Clock is available [here](https://cheetahchu.github.io/linear-clock/)
 
 * [[Custom Options]]
 * [[Tips]]
+
+* [[Changelog]]
