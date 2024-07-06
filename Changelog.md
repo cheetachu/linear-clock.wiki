@@ -12,3 +12,7 @@ Exactly on the hour, a 0% filled box can be confused for 100% if someone isn't p
 
 `hideHelp` option was added. When added to the URL, the help link will not be shown.
 
+***
+
+Added day of week to digitial clock display.
+
