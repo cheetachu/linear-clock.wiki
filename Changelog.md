@@ -1,4 +1,4 @@
-#2024-06-07
+# 2024-06-07
 
 Various sleep mode changes:
 * Fixed a bug where the separator was one hour off from where it should be.
