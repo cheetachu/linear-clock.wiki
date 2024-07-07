@@ -7,7 +7,9 @@ Various sleep mode changes:
 
 ***
 
-Being able to see where the clock starts and ends is essential to read it correctly, but sometimes wasn't clear from a distance, or if there's a glare. The last colored box of the clock was changed to be slightly brighter to aid in reading it during bad conditions.
+Made the end of the clock more visible.
+
+From a distance, or with a glare, the end of the clock isn't always clear. The last colored box was made slightly brighter than the others to help.
 
 # 2024-06-06
 
