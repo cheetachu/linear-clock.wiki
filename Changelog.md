@@ -1,3 +1,10 @@
+#2024-06-07
+
+Various sleep mode changes:
+* Fixed a bug where the separator was one hour off from where it should be.
+* Modified sleep mode so after the last waking hour, the clock changes so the start of the clock is at the first hour of sleep.
+* Added color scheme for night mode.
+
 # 2024-06-06
 
 Changelog created. Stuff happened before this, but it shall be lost to history.
