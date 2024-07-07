@@ -5,6 +5,10 @@ Various sleep mode changes:
 * Modified sleep mode so after the last waking hour, the clock changes so the first hour shown is the first hour of sleep.
 * Added color scheme for night mode.
 
+***
+
+Being able to see where the clock starts and ends is essential to read it correctly, but sometimes wasn't clear from a distance, or if there's a glare. The last colored box of the clock was changed to be slightly brighter to aid in reading it during bad conditions.
+
 # 2024-06-06
 
 Changelog created. Stuff happened before this, but it shall be lost to history.
