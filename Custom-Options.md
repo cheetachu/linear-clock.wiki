@@ -38,7 +38,7 @@ Example: https://cheetahchu.github.io/linear-clock/?separators[]=7&separators[]=
 
 ## `separators`
 
-If false, hides separators. Not to be confused with `separators[]`.
+If true, shows separators that divide certain groups of hours. Not to be confused with `separators[]`.
 
 Default: true
 
@@ -53,6 +53,8 @@ If set to true, the standard 12-hour AM/PM clock is used.
 Default: false
 
 Example: https://cheetahchu.github.io/linear-clock/?hour12=true
+
+# Appearance Mods
 
 ## `help`
 
@@ -80,15 +82,21 @@ Example: https://cheetahchu.github.io/linear-clock/?fillMode=true
 
 ## `background`
 
-If set to false, a transparent background is used. This is useful if the clock is being used in a widget.
+If set to true, the standard dark background is present. Setting it to false will make the background transparent.
+
+This will not work for standard browsers, but is useful for using Linear Clock in widgets.
 
 Default: true
 
 Example: https://cheetahchu.github.io/linear-clock/?background=false
 
+# Screen Burn Mitigation
+
+Older displays may be vulnerable to images burned into the screen if the same thing is displayed for long periods of time. To help mitigate (but not eliminate) the risk, the pixels of the clock subtly shift back and forth over long periods of time.
+
 ## `wiggle`
 
-While true, the elements in the clock subtly wiggle by a few pixels over long periods of time, to help reduce (but not necessarily eliminate) screen burn risk. 
+While true, pixel-shifting is enabled.
 
 Default: true
 
