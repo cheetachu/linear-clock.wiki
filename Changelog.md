@@ -1,3 +1,7 @@
+# 2024-06-08
+
+Changed separators to display the line _before_ the specified hour, not after. This is more intuitive, so if you say to separate 10 AM, it puts a line between 9:59 AM and 10:01 AM, as you'd expect.
+
 # 2024-06-07
 
 Various sleep mode changes:
