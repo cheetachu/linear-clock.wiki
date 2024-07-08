@@ -48,3 +48,9 @@ Example: https://cheetahchu.github.io/linear-clock/?hour12=true
 A help link appears on the page by default. For a cleaner interface, you can set `hideHelp` to true and the link won't appear.
 
 Example: https://cheetahchu.github.io/linear-clock/?hideHelp=true
+
+## `wiggle`
+
+By default, the elements in the clock subtly wiggle by a few pixels over long periods of time, to help reduce (but not necessarily eliminate) screen burn risk. Wiggle can be disabled by setting this to false.
+
+Example: https://cheetahchu.github.io/linear-clock/?wiggle=false
