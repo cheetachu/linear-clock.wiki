@@ -1,6 +1,6 @@
 # 2024-06-08
 
-Changed separators to display the line _before_ the specified hour, not after. This is more intuitive, so if you say to separate 10 AM, it puts a line between 9:59 AM and 10:01 AM, as you'd expect.
+Changed separators to display the line _before_ the specified hour, not after. Now, if you tell it to separate at 10 AM, it puts a line between 9:59 AM and 10:01 AM.
 
 ***
 
