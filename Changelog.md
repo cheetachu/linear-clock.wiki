@@ -11,6 +11,10 @@ Made the end of the clock more visible.
 
 From a distance, or with a glare, the end of the clock isn't always clear. The last colored box was made slightly brighter than the others to help.
 
+***
+
+Components will now gradually shift a few pixels back and forth over long periods of time, to help reduce risk of screen burn.
+
 # 2024-06-06
 
 Changelog created. Stuff happened before this, but it shall be lost to history.
