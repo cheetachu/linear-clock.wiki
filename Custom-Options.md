@@ -2,18 +2,24 @@ Customization options can be set through the URL.
 
 # Start and End Hours
 
+The first and last hour to show on the clock.
+
+The clock shows only your specified hours normally, to give you a good sense of progression of your waking day. By default, it's set from 6 AM to 10 PM. 
+
+You can set it to whatever you want. The clock also allows wrapping across days (such as from 10 PM to 2 PM the next day), which may be useful for night owls or night shift workers.
+
 ## `startHour`
 
 A number between 0 and 23. This defines the first hour to show in a day.
 
 ## `endHour`
 
-A number between 0 and 23. This defines the last hour to show in a day. If this is a smaller number than startHour, the clock will wrap across days, which may be helpful for people with night shifts.
+A number between 0 and 23. This defines the last hour to show in a day. If this is a smaller number than startHour, the clock will wrap across days.
 
 Example: https://cheetahchu.github.io/linear-clock/?startHour=6&endHour=22
 
 # Separators
-Separators divide up chunks of the day with lines. By default, they group morning, afternoon, and evening. 
+Separators are the white lines that divide the days into chunks. By default, they group morning, afternoon, and evening. 
 
 ## `separators[]`
 
@@ -39,6 +45,6 @@ Example: https://cheetahchu.github.io/linear-clock/?hour12=true
 
 ## `hideHelp`
 
-If set to true, the help link will not appear.
+A help link appears on the page by default. For a cleaner interface, you can set `hideHelp` to true and the link won't appear.
 
 Example: https://cheetahchu.github.io/linear-clock/?hideHelp=true
