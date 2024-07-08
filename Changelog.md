@@ -2,6 +2,10 @@
 
 Changed separators to display the line _before_ the specified hour, not after. This is more intuitive, so if you say to separate 10 AM, it puts a line between 9:59 AM and 10:01 AM, as you'd expect.
 
+***
+
+Added `wiggle` option. Wiggle is on by default, and is intended to reduce the risk of screen burn by subtly shifting elements by a few pixels over time. When set to false, this will be disabled.
+
 # 2024-06-07
 
 Various sleep mode changes:
