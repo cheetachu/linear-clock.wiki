@@ -8,15 +8,10 @@ Added `wiggle` option. Wiggle is on by default, and is intended to reduce the ri
 
 ***
 
-Added `background` option, which allows you to make the clock's background transparent. This is mostly only useful for use in widgets.
-
-***
-
-Added `hideDigital` option, which hides the digital time and date. This is mostly useful for use in widgets where the time and date is already available nearby.
-
-***
-
-Added `fillMode` option. When set to true, the clock will try to take up as much available space as possible. Useful for use in widgets.
+Added better support for using Linear Clock in an external widget or iframe.
+* Added `background` option, which allows you to make the clock's background transparent.
+* Added `hideDigital` option, which hides the digital time and date.
+* Added `fillMode` option, which will make the clock take up as much available space as possible.
 
 # 2024-06-07
 
