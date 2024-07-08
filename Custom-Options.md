@@ -19,13 +19,13 @@ A number between 0 and 23. This defines the last hour to show in a day. If this 
 Example: https://cheetahchu.github.io/linear-clock/?startHour=6&endHour=22
 
 # Separators
-Separators are the white lines that divide the days into chunks. By default, they group morning, afternoon, and evening. 
+Separators are the white lines that divide the days into chunks. By default, they split times at 9 AM, 12 PM, and 5 PM.
 
 ## `separators[]`
 
 Change separator locations. Each hour must be between 0 and 23, and between `startHour `and `endHour`.
 
-Separators will appear _following_ the hour you specify.
+A separator will appear _before_ the specified hour box, as this is when the hour begins.
 
 Example: [https://cheetahchu.github.io/linear-clock/?separators[]=7&separators[]=10&separators[]=18](https://cheetahchu.github.io/linear-clock/?separators%5B%5D=7&separators%5B%5D=10&separators%5B%5D=18)
 
