@@ -54,3 +54,7 @@ Example: https://cheetahchu.github.io/linear-clock/?hideHelp=true
 By default, the elements in the clock subtly wiggle by a few pixels over long periods of time, to help reduce (but not necessarily eliminate) screen burn risk. Wiggle can be disabled by setting this to false.
 
 Example: https://cheetahchu.github.io/linear-clock/?wiggle=false
+
+## `background`
+
+By default, there is a dark background behind the clock. If `background` is set to false, it is replaced by a transparent background. This is useful if the clock is being used in a widget.
