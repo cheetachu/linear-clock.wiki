@@ -49,12 +49,18 @@ A help link appears on the page by default. For a cleaner interface, you can set
 
 Example: https://cheetahchu.github.io/linear-clock/?hideHelp=true
 
+## `hideDigital`
+
+By default, a digital clock with the current date is shown. If set to true, the digital time and date will be hidden.
+
+This is useful if being used in a widget where the time and date is already available elsewhere.
+
+## `background`
+
+By default, there is a dark background behind the clock. If `background` is set to false, it is replaced by a transparent background. This is useful if the clock is being used in a widget.
+
 ## `wiggle`
 
 By default, the elements in the clock subtly wiggle by a few pixels over long periods of time, to help reduce (but not necessarily eliminate) screen burn risk. Wiggle can be disabled by setting this to false.
 
 Example: https://cheetahchu.github.io/linear-clock/?wiggle=false
-
-## `background`
-
-By default, there is a dark background behind the clock. If `background` is set to false, it is replaced by a transparent background. This is useful if the clock is being used in a widget.
