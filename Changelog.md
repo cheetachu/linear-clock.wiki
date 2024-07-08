@@ -14,6 +14,10 @@ Added `background` option, which allows you to make the clock's background trans
 
 Added `hideDigital` option, which hides the digital time and date. This is mostly useful for use in widgets where the time and date is already available nearby.
 
+***
+
+Added `fillMode` option. When set to true, the clock will try to take up as much available space as possible. Useful for use in widgets.
+
 # 2024-06-07
 
 Various sleep mode changes:
