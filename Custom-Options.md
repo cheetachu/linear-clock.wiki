@@ -55,9 +55,17 @@ By default, a digital clock with the current date is shown. If set to true, the 
 
 This is useful if being used in a widget where the time and date is already available elsewhere.
 
+## `fillMode`
+
+When set to true, the clock will try to fill as much available space as possible. This is useful in widgets. This is disabled by default.
+
+Example: https://cheetahchu.github.io/linear-clock/?fillMode=true
+
 ## `background`
 
 By default, there is a dark background behind the clock. If `background` is set to false, it is replaced by a transparent background. This is useful if the clock is being used in a widget.
+
+Example: https://cheetahchu.github.io/linear-clock/?background=false
 
 ## `wiggle`
 
