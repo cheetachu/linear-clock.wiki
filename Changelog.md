@@ -6,6 +6,10 @@ Changed separators to display the line _before_ the specified hour, not after. N
 
 Added `wiggle` option. Wiggle is on by default, and is intended to reduce the risk of screen burn by subtly shifting elements by a few pixels over time. When set to false, this will be disabled.
 
+***
+
+Added `background` option, which allows you to make the clock's background transparent. This is mostly only useful for use in widgets.
+
 # 2024-06-07
 
 Various sleep mode changes:
