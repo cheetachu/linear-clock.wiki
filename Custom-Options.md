@@ -20,7 +20,7 @@ A number between 0 and 23. This defines the last hour to show in a day. If this 
 
 Default: 22
 
-Example: https://cheetahchu.github.io/linear-clock/?startHour=6&endHour=22
+Example: https://cheetachu.github.io/linear-clock/?startHour=6&endHour=22
 
 # Separators
 
@@ -34,7 +34,7 @@ A separator will appear _before_ the specified hour box, as this is when the hou
 
 Defaults: 9, 12, 17
 
-Example: https://cheetahchu.github.io/linear-clock/?separators[]=7&separators[]=10&separators[]=18
+Example: https://cheetachu.github.io/linear-clock/?separators[]=7&separators[]=10&separators[]=18
 
 ## `separators`
 
@@ -42,7 +42,7 @@ If true, shows separators that divide certain groups of hours. Not to be confuse
 
 Default: true
 
-Example: https://cheetahchu.github.io/linear-clock/?separators=false
+Example: https://cheetachu.github.io/linear-clock/?separators=false
 
 # 12/24-Hour Clock
 
@@ -52,7 +52,7 @@ If set to true, the standard 12-hour AM/PM clock is used.
 
 Default: false
 
-Example: https://cheetahchu.github.io/linear-clock/?hour12=true
+Example: https://cheetachu.github.io/linear-clock/?hour12=true
 
 # Appearance Mods
 
@@ -62,7 +62,7 @@ While true, a help link appears on the page. Set to false for a cleaner interfac
 
 Default: true
 
-Example: https://cheetahchu.github.io/linear-clock/?help=false
+Example: https://cheetachu.github.io/linear-clock/?help=false
 
 ## `digital`
 
@@ -70,7 +70,7 @@ While true, a standard digital clock with time and date is visible. If set to fa
 
 Default: true
 
-Example: https://cheetahchu.github.io/linear-clock/?digital=false
+Example: https://cheetachu.github.io/linear-clock/?digital=false
 
 ## `fillMode`
 
@@ -78,7 +78,7 @@ When set to true, the clock will try to fill as much available space as possible
 
 Default: false
 
-Example: https://cheetahchu.github.io/linear-clock/?fillMode=true
+Example: https://cheetachu.github.io/linear-clock/?fillMode=true
 
 ## `background`
 
@@ -88,7 +88,7 @@ This will not work for standard browsers, but is useful for using Linear Clock i
 
 Default: true
 
-Example: https://cheetahchu.github.io/linear-clock/?background=false
+Example: https://cheetachu.github.io/linear-clock/?background=false
 
 # Screen Burn Mitigation
 
@@ -100,4 +100,4 @@ While true, pixel-shifting is enabled.
 
 Default: true
 
-Example: https://cheetahchu.github.io/linear-clock/?wiggle=false
+Example: https://cheetachu.github.io/linear-clock/?wiggle=false
