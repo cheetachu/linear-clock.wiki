@@ -3,13 +3,13 @@
 ## Chrome:
 * Go to Settings.
 * Search for "home".
-* Under "Toolbar", select "Enter Custom Web Address" and input "https://cheetahchu.github.io/linear-clock/"
+* Under "Toolbar", select "Enter Custom Web Address" and input "https://cheetachu.github.io/linear-clock/"
 * At the top, under "New Tab Page", change "New tab page shows" to "Homepage."
 
 ## Firefox:
 * Go to Settings.
 * Search for "new tab".
-* Under "New Windows and Tabs", set "Homepage and new windows" to "Custom URLs..." and enter "https://cheetahchu.github.io/linear-clock/"
+* Under "New Windows and Tabs", set "Homepage and new windows" to "Custom URLs..." and enter "https://cheetachu.github.io/linear-clock/"
 
 # Displaying Linear Clock On Other Devices
 
