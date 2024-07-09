@@ -1,4 +1,4 @@
-The Linear Clock is available [here](https://cheetahchu.github.io/linear-clock/).
+The Linear Clock is available [here](https://cheetachu.github.io/linear-clock/).
 
 # Useful Pages
 
