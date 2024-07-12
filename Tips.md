@@ -19,8 +19,8 @@ It can also be displayed onto anything that supports Chromecast (such as a spare
 
 # Use in Widgets
 
-The clock can be displayed through various widgets (such as on Dakboard). A number of settings are available to support this.
+The clock can be fairly easily displayed through various widgets (such as on Dakboard).
 
-The following link is a pre-configured setting that will work for many. It has minimal components, fills available space, has a transparent background, and only shows the number for the current hour. You can tweak this further for your particular needs:
+The following link can be used as a pre-configured setting that will work for many widgets. It has minimal components, fills available space, has a transparent background, and only shows the number for the current hour. You can tweak this further for your particular needs:
 
 https://cheetachu.github.io/linear-clock/?help=false&background=false&fillMode=true&offNumbers=false
