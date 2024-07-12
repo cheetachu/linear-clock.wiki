@@ -17,7 +17,7 @@ Linear Clock can be viewed using anything that shows web pages, and can be set a
 
 It can also be displayed onto anything that supports Chromecast (such as a spare monitor, TV, etc.) using [CastDeck](https://nlcamarillo.github.io/castDeck/).
 
-# Widgets
+# Use in Widgets
 
 The clock can be displayed through various widgets (such as on Dakboard). A number of settings are available to support this.
 
